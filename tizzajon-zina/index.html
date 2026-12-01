@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1080px; height: 1920px; overflow: hidden; background: #FFF6E5; }
+      #root { position: relative; width: 1080px; height: 1920px; font-family: "Montserrat", sans-serif; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="49.5" data-width="1080" data-height="1920">
+      <div id="sc1" data-composition-id="sc1" data-composition-src="compositions/sc1.html" data-start="0" data-duration="4.6" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sc2" data-composition-id="sc2" data-composition-src="compositions/sc2.html" data-start="4.6" data-duration="3.35" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sc3" data-composition-id="sc3" data-composition-src="compositions/sc3.html" data-start="7.95" data-duration="13.0" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sc4" data-composition-id="sc4" data-composition-src="compositions/sc4.html" data-start="20.95" data-duration="6.6" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sc5" data-composition-id="sc5" data-composition-src="compositions/sc5.html" data-start="27.55" data-duration="8.65" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sc6" data-composition-id="sc6" data-composition-src="compositions/sc6.html" data-start="36.2" data-duration="7.75" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="sc7" data-composition-id="sc7" data-composition-src="compositions/sc7.html" data-start="43.95" data-duration="5.55" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="captions" data-composition-id="captions" data-composition-src="compositions/captions.html" data-start="0" data-duration="49.5" data-track-index="2" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+      <audio id="vo1" class="clip" src="assets/audio/vo1.mp3" data-start="0.3" data-duration="4.09" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo2" class="clip" src="assets/audio/vo2.mp3" data-start="4.8" data-duration="2.89" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo3" class="clip" src="assets/audio/vo3.mp3" data-start="8.11" data-duration="12.61" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo4" class="clip" src="assets/audio/vo4.mp3" data-start="21.12" data-duration="6.21" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo5" class="clip" src="assets/audio/vo5.mp3" data-start="27.74" data-duration="8.25" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo6" class="clip" src="assets/audio/vo6.mp3" data-start="36.4" data-duration="7.31" data-track-index="3" data-volume="1"></audio>
+      <audio id="vo7" class="clip" src="assets/audio/vo7.mp3" data-start="44.12" data-duration="3.94" data-track-index="3" data-volume="1"></audio>
+    </div>
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>

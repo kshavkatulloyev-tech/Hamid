@@ -1,0 +1,57 @@
+<template>
+  <style>
+#root{position:absolute;inset:0;font-family:"Montserrat",sans-serif;}
+.cap{position:absolute;left:0;right:0;top:1180px;text-align:center;}
+.cap span{display:inline-block;max-width:940px;padding:14px 30px;border-radius:26px;background:rgba(22,50,92,.9);color:#fff;font-weight:800;font-size:54px;line-height:1.18;}
+  </style>
+  <div id="root" data-composition-id="captions" data-width="1080" data-height="1920">
+    <div id="cap0" class="cap clip" data-start="0.3" data-duration="2.12"><span>Тиззангиз зинадан чиқаётганда эмас,</span></div>
+    <div id="cap1" class="cap clip" data-start="2.42" data-duration="1.81"><span>тушаётганда кўпроқ оғрийдими?</span></div>
+    <div id="cap2" class="cap clip" data-start="4.8" data-duration="1.24"><span>Буни кўпчилик сезади,</span></div>
+    <div id="cap3" class="cap clip" data-start="6.04" data-duration="1.47"><span>лекин сабабини билмайди.</span></div>
+    <div id="cap4" class="cap clip" data-start="8.11" data-duration="2.0"><span>Зинадан тушганда тиззага тушадиган</span></div>
+    <div id="cap5" class="cap clip" data-start="10.11" data-duration="1.42"><span>юк вазнингиздан бир неча</span></div>
+    <div id="cap6" class="cap clip" data-start="11.53" data-duration="1.23"><span>баробар ошиб кетади.</span></div>
+    <div id="cap7" class="cap clip" data-start="13.67" data-duration="2.12"><span>Тиззангизда яширин касаллик бўлса,</span></div>
+    <div id="cap8" class="cap clip" data-start="15.79" data-duration="1.75"><span>у бу юкламани кўтаролмайди.</span></div>
+    <div id="cap9" class="cap clip" data-start="18.25" data-duration="2.29"><span>Тиззани сон мушаклари ушлаб туради.</span></div>
+    <div id="cap10" class="cap clip" data-start="21.12" data-duration="1.72"><span>Агар бу мушаклар заифлашган</span></div>
+    <div id="cap11" class="cap clip" data-start="22.84" data-duration="1.34"><span>бўлса ёки тоғай ейила</span></div>
+    <div id="cap12" class="cap clip" data-start="24.18" data-duration="1.72"><span>бошлаган бўлса, оғриқ айнан</span></div>
+    <div id="cap13" class="cap clip" data-start="25.9" data-duration="1.25"><span>шу пайтда билинади.</span></div>
+    <div id="cap14" class="cap clip" data-start="27.74" data-duration="1.65"><span>Оғриқни эътиборсиз қолдирманг.</span></div>
+    <div id="cap15" class="cap clip" data-start="30.22" data-duration="2.36"><span>Мутахассис кўригидан кейин физиотерапия</span></div>
+    <div id="cap16" class="cap clip" data-start="32.58" data-duration="1.51"><span>ва махсус машқлар тиззани</span></div>
+    <div id="cap17" class="cap clip" data-start="34.09" data-duration="1.74"><span>мустаҳкамлашга ёрдам беради.</span></div>
+    <div id="cap18" class="cap clip" data-start="36.4" data-duration="0.53"><span>Сизда-чи?</span></div>
+    <div id="cap19" class="cap clip" data-start="37.68" data-duration="2.11"><span>Тиззангиз қачон кўпроқ оғрийди:</span></div>
+    <div id="cap20" class="cap clip" data-start="39.92" data-duration="1.69"><span>чиққандами ёки тушгандами?</span></div>
+    <div id="cap21" class="cap clip" data-start="42.54" data-duration="0.89"><span>Изоҳга ёзинг.</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+tl.fromTo("#cap0 span",{y:18,opacity:0},{y:0,opacity:1,duration:.16,ease:"power2.out"},0.3);tl.to("#cap0 span",{opacity:0,duration:.1},2.32);
+tl.fromTo("#cap1 span",{y:18,opacity:0},{y:0,opacity:1,duration:.16,ease:"power2.out"},2.42);tl.to("#cap1 span",{opacity:0,duration:.1},4.13);
+tl.fromTo("#cap2 span",{y:18,opacity:0},{y:0,opacity:1,duration:.16,ease:"power2.out"},4.8);tl.to("#cap2 span",{opacity:0,duration:.1},5.94);
+tl.fromTo("#cap3 span",{y:18,opacity:0},{y:0,opacity:1,duration:.16,ease:"power2.out"},6.04);tl.to("#cap3 span",{opacity:0,duration:.1},7.41);
+tl.fromTo("#cap4 span",{y:18,opacity:0},{y:0,opacity:1,duration:.16,ease:"power2.out"},8.11);tl.to("#cap4 span",{opacity:0,duration:.1},10.01);
+tl.fromTo("#cap5 span",{y:18,opacity:0},{y:0,opacity:1,duration:.16,ease:"power2.out"},10.11);tl.to("#cap5 span",{opacity:0,duration:.1},11.43);
+tl.fromTo("#cap6 span",{y:18,opacity:0},{y:0,opacity:1,duration:.16,ease:"power2.out"},11.53);tl.to("#cap6 span",{opacity:0,duration:.1},12.66);
+tl.fromTo("#cap7 span",{y:18,opacity:0},{y:0,opacity:1,duration:.16,ease:"power2.out"},13.67);tl.to("#cap7 span",{opacity:0,duration:.1},15.69);
+tl.fromTo("#cap8 span",{y:18,opacity:0},{y:0,opacity:1,duration:.16,ease:"power2.out"},15.79);tl.to("#cap8 span",{opacity:0,duration:.1},17.44);
+tl.fromTo("#cap9 span",{y:18,opacity:0},{y:0,opacity:1,duration:.16,ease:"power2.out"},18.25);tl.to("#cap9 span",{opacity:0,duration:.1},20.44);
+tl.fromTo("#cap10 span",{y:18,opacity:0},{y:0,opacity:1,duration:.16,ease:"power2.out"},21.12);tl.to("#cap10 span",{opacity:0,duration:.1},22.74);
+tl.fromTo("#cap11 span",{y:18,opacity:0},{y:0,opacity:1,duration:.16,ease:"power2.out"},22.84);tl.to("#cap11 span",{opacity:0,duration:.1},24.08);
+tl.fromTo("#cap12 span",{y:18,opacity:0},{y:0,opacity:1,duration:.16,ease:"power2.out"},24.18);tl.to("#cap12 span",{opacity:0,duration:.1},25.8);
+tl.fromTo("#cap13 span",{y:18,opacity:0},{y:0,opacity:1,duration:.16,ease:"power2.out"},25.9);tl.to("#cap13 span",{opacity:0,duration:.1},27.05);
+tl.fromTo("#cap14 span",{y:18,opacity:0},{y:0,opacity:1,duration:.16,ease:"power2.out"},27.74);tl.to("#cap14 span",{opacity:0,duration:.1},29.29);
+tl.fromTo("#cap15 span",{y:18,opacity:0},{y:0,opacity:1,duration:.16,ease:"power2.out"},30.22);tl.to("#cap15 span",{opacity:0,duration:.1},32.48);
+tl.fromTo("#cap16 span",{y:18,opacity:0},{y:0,opacity:1,duration:.16,ease:"power2.out"},32.58);tl.to("#cap16 span",{opacity:0,duration:.1},33.99);
+tl.fromTo("#cap17 span",{y:18,opacity:0},{y:0,opacity:1,duration:.16,ease:"power2.out"},34.09);tl.to("#cap17 span",{opacity:0,duration:.1},35.73);
+tl.fromTo("#cap18 span",{y:18,opacity:0},{y:0,opacity:1,duration:.16,ease:"power2.out"},36.4);tl.to("#cap18 span",{opacity:0,duration:.1},36.83);
+tl.fromTo("#cap19 span",{y:18,opacity:0},{y:0,opacity:1,duration:.16,ease:"power2.out"},37.68);tl.to("#cap19 span",{opacity:0,duration:.1},39.69);
+tl.fromTo("#cap20 span",{y:18,opacity:0},{y:0,opacity:1,duration:.16,ease:"power2.out"},39.92);tl.to("#cap20 span",{opacity:0,duration:.1},41.51);
+tl.fromTo("#cap21 span",{y:18,opacity:0},{y:0,opacity:1,duration:.16,ease:"power2.out"},42.54);tl.to("#cap21 span",{opacity:0,duration:.1},43.33);
+    window.__timelines["captions"] = tl;
+  </script>
+</template>

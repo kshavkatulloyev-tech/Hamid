@@ -1,0 +1,107 @@
+<template>
+  <style>
+
+#root{position:absolute;inset:0;overflow:hidden;font-family:"Montserrat",sans-serif;}
+.bg{position:absolute;inset:0;background:linear-gradient(180deg,#DFF1FF 0%,#FFF6E5 62%,#FFE9C7 100%);}
+.tag{position:absolute;left:0;right:0;text-align:center;font-weight:900;color:#16325c;}
+.pill{display:inline-block;padding:18px 40px;border-radius:999px;font-weight:900;font-size:62px;border:6px solid #3b2418;box-shadow:0 10px 0 #3b2418;}
+.char{position:absolute;}
+.burst{position:absolute;z-index:5;font-weight:900;color:#fff;-webkit-text-stroke:3px #3b2418;}
+
+
+#s4-tz{left:300px;top:330px;width:480px;height:816px;}
+#s4-lab1,#s4-lab2{top:200px;}
+#s4-lab1 .pill{background:#ffb648;font-size:56px;}
+#s4-lab2 .pill{background:#7EC8F0;font-size:56px;}
+#s4-pain{left:660px;top:600px;font-size:120px;color:#d92d20;-webkit-text-stroke:5px #3b2418;}
+#s4-star{position:absolute;left:330px;top:630px;width:420px;height:420px;}
+.crumb{position:absolute;width:22px;height:22px;border-radius:50%;background:#7EC8F0;border:4px solid #3b2418;top:1020px;}
+
+  </style>
+  <div id="root" data-composition-id="sc4" data-width="1080" data-height="1920">
+    <div class="bg"></div>
+
+    <svg id="s4-star" class="clip" data-start="5.0" data-duration="1.6" viewBox="-100 -100 200 200">
+      <polygon points="0,-95 22,-30 92,-30 35,10 56,80 0,38 -56,80 -35,10 -92,-30 -22,-30" fill="#ff3b30" stroke="#3b2418" stroke-width="6" opacity=".9"/></svg>
+    <div id="s4-tz" class="char">
+<svg id="s4t-svg" viewBox="0 -230 400 680" width="100%" height="100%" overflow="visible">
+  <defs>
+    <radialGradient id="s4t-hotg"><stop offset="0" stop-color="#ff2d2d" stop-opacity=".95"/><stop offset="1" stop-color="#ff2d2d" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse id="s4t-shadow" cx="200" cy="438" rx="125" ry="14" fill="rgba(0,0,0,.13)"/>
+  <g id="s4t-legs" stroke="#3b2418" stroke-width="8" stroke-linejoin="round">
+    <path d="M150 330 L148 405 Q148 420 165 420 L185 420 L188 330 Z" fill="#F7C9A4"/>
+    <path d="M250 330 L252 405 Q252 420 235 420 L215 420 L212 330 Z" fill="#F7C9A4"/>
+    <ellipse cx="160" cy="424" rx="34" ry="14" fill="#2f6fd6"/>
+    <ellipse cx="240" cy="424" rx="34" ry="14" fill="#2f6fd6"/>
+  </g>
+    <g id="s4t-cart"><ellipse cx="200" cy="352" rx="128" ry="28" fill="#7EC8F0" stroke="#3b2418" stroke-width="7"/>
+      <ellipse cx="170" cy="345" rx="40" ry="7" fill="#C9ECFF"/></g>
+  <g id="s4t-armL"><path d="M88 215 Q55 245 42 290" stroke="#3b2418" stroke-width="22" fill="none" stroke-linecap="round"/>
+    <path d="M88 215 Q55 245 42 290" stroke="#F7C9A4" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <circle cx="40" cy="296" r="19" fill="#F7C9A4" stroke="#3b2418" stroke-width="7"/></g>
+  <g id="s4t-armR"><path d="M312 215 Q345 245 358 290" stroke="#3b2418" stroke-width="22" fill="none" stroke-linecap="round"/>
+    <path d="M312 215 Q345 245 358 290" stroke="#F7C9A4" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <circle cx="360" cy="296" r="19" fill="#F7C9A4" stroke="#3b2418" stroke-width="7"/></g>
+    <g id="s4t-musL" class="mus">
+      <path d="M202 70 L112 78 C92 0 78 -110 72 -225 L202 -225 Z" fill="#E8676B" stroke="#3b2418" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M100 -170 C112 -100 122 -30 140 60 M140 -200 C146 -120 152 -40 166 60" stroke="#B9424A" stroke-width="5" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="s4t-musR" class="mus">
+      <path d="M198 70 L288 78 C308 0 322 -110 328 -225 L198 -225 Z" fill="#E8676B" stroke="#3b2418" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M300 -170 C288 -100 278 -30 260 60 M260 -200 C254 -120 248 -40 234 60" stroke="#B9424A" stroke-width="5" fill="none" stroke-linecap="round"/>
+    </g>
+  <g id="s4t-body">
+    <path d="M200 40 C300 40 340 120 335 210 C330 300 290 348 200 348 C110 348 70 300 65 210 C60 120 100 40 200 40Z" fill="#F7C9A4" stroke="#3b2418" stroke-width="9"/>
+    <ellipse cx="200" cy="108" rx="66" ry="42" fill="#FFE6D0"/>
+    <path d="M150 96 Q200 70 250 96" stroke="#E9A982" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <circle id="s4t-hot" cx="200" cy="170" r="95" fill="url(#s4t-hotg)" opacity="0"/>
+    <g id="s4t-crack" fill="none" stroke="#8a2b1f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0">
+      <path d="M118 120 L140 150 L128 172 L152 196"/><path d="M286 110 L262 140 L278 160 L256 186"/><path d="M200 300 L190 322 L206 338"/>
+    </g>
+    <ellipse cx="122" cy="252" rx="22" ry="13" fill="#F59C9C" opacity=".75"/>
+    <ellipse cx="278" cy="252" rx="22" ry="13" fill="#F59C9C" opacity=".75"/>
+    <g id="s4t-eyes">
+      <ellipse cx="160" cy="205" rx="30" ry="36" fill="#fff" stroke="#3b2418" stroke-width="6"/>
+      <ellipse cx="240" cy="205" rx="30" ry="36" fill="#fff" stroke="#3b2418" stroke-width="6"/>
+      <g id="s4t-pupils"><circle cx="164" cy="212" r="14" fill="#3b2418"/><circle cx="244" cy="212" r="14" fill="#3b2418"/>
+        <circle cx="169" cy="206" r="5" fill="#fff"/><circle cx="249" cy="206" r="5" fill="#fff"/></g>
+    </g>
+    <g id="s4t-browN" stroke="#3b2418" stroke-width="7" fill="none" stroke-linecap="round"><path d="M135 158 Q160 146 185 156"/><path d="M215 156 Q240 146 265 158"/></g>
+    <g id="s4t-browW" stroke="#3b2418" stroke-width="7" fill="none" stroke-linecap="round" opacity="0"><path d="M135 150 Q160 160 185 170"/><path d="M215 170 Q240 160 265 150"/></g>
+    <path id="s4t-mSmile" d="M168 262 Q200 292 232 262" stroke="#3b2418" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path id="s4t-mGrin" d="M160 256 Q200 316 240 256 Z" fill="#7a2e2e" stroke="#3b2418" stroke-width="7" stroke-linejoin="round" opacity="0"/>
+    <path id="s4t-mPain" d="M162 284 Q200 250 238 284 L230 292 Q200 270 170 292 Z" fill="#7a2e2e" stroke="#3b2418" stroke-width="7" stroke-linejoin="round" opacity="0"/>
+    <ellipse id="s4t-mO" cx="200" cy="274" rx="17" ry="21" fill="#7a2e2e" stroke="#3b2418" stroke-width="6" opacity="0"/>
+    <path id="s4t-sweat" d="M318 150 Q332 175 318 186 Q304 175 318 150Z" fill="#7EC8F0" stroke="#3b2418" stroke-width="4" opacity="0"/>
+  </g>
+</svg></div>
+    <div id="s4-lab1" class="tag clip" data-start="0.3" data-duration="2.8"><span class="pill">Мушак заифлашса</span></div>
+    <div id="s4-lab2" class="tag clip" data-start="3.1" data-duration="3.5"><span class="pill">Тоғай ейилса</span></div>
+    <div id="s4-c1" class="crumb clip" style="left:380px" data-start="3.5" data-duration="1.6"></div>
+    <div id="s4-c2" class="crumb clip" style="left:690px" data-start="3.8" data-duration="1.6"></div>
+    <div id="s4-c3" class="crumb clip" style="left:520px" data-start="4.2" data-duration="1.4"></div>
+    <div id="s4-pain" class="burst clip" data-start="5.0" data-duration="1.6">Ой!</div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#s4-lab1",{scale:.4},{scale:1,duration:.35,ease:"back.out(3)"},0.3);
+    tl.fromTo("#s4t-musL",{scaleX:1},{scaleX:.45,svgOrigin:"200 70",duration:1.6,ease:"power2.inOut"},0.6);
+    tl.fromTo("#s4t-musR",{scaleX:1},{scaleX:.45,svgOrigin:"200 70",duration:1.6,ease:"power2.inOut"},0.75);
+    tl.to("#s4t-musL path:first-child,#s4t-musR path:first-child",{fill:"#F2B3B0",duration:1.4},0.7);
+    tl.set("#s4t-browN",{opacity:0},1.2);tl.set("#s4t-browW",{opacity:1},1.2);
+    tl.set("#s4t-mSmile",{opacity:0},1.2);tl.set("#s4t-mO",{opacity:1},1.2);
+    tl.fromTo("#s4-lab2",{scale:.4},{scale:1,duration:.35,ease:"back.out(3)"},3.1);
+    tl.fromTo("#s4t-cart",{scaleY:1,scaleX:1},{scaleY:.32,scaleX:.85,svgOrigin:"200 352",duration:1.6,ease:"power1.inOut"},3.3);
+    tl.fromTo(".crumb",{y:0,opacity:1},{y:60,opacity:0,duration:1.2,ease:"power1.in",stagger:.3},3.5);
+    tl.to("#s4t-body,#s4t-armL,#s4t-armR,#s4t-musL,#s4t-musR",{y:16,duration:1.6,ease:"power1.inOut"},3.3);
+    tl.set("#s4t-mO",{opacity:0},5.0);tl.set("#s4t-mPain",{opacity:1},5.0);
+    tl.fromTo("#s4-star",{scale:.2,rotation:0},{scale:1.15,rotation:20,duration:.35,ease:"back.out(3)"},5.0);
+    tl.fromTo("#s4-pain",{scale:.3,rotation:-15},{scale:1,rotation:-6,duration:.3,ease:"back.out(3)"},5.0);
+    tl.fromTo("#s4-tz",{x:0},{x:10,duration:.05,yoyo:true,repeat:11,ease:"none"},5.05);
+
+    window.__timelines["sc4"] = tl;
+  </script>
+</template>

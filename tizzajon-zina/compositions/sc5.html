@@ -1,0 +1,110 @@
+<template>
+  <style>
+
+#root{position:absolute;inset:0;overflow:hidden;font-family:"Montserrat",sans-serif;}
+.bg{position:absolute;inset:0;background:linear-gradient(180deg,#DFF1FF 0%,#FFF6E5 62%,#FFE9C7 100%);}
+.tag{position:absolute;left:0;right:0;text-align:center;font-weight:900;color:#16325c;}
+.pill{display:inline-block;padding:18px 40px;border-radius:999px;font-weight:900;font-size:62px;border:6px solid #3b2418;box-shadow:0 10px 0 #3b2418;}
+.char{position:absolute;}
+.burst{position:absolute;z-index:5;font-weight:900;color:#fff;-webkit-text-stroke:3px #3b2418;}
+
+
+#s5-warn{position:absolute;left:340px;top:230px;width:400px;height:360px;}
+#s5-tz{left:370px;top:560px;width:340px;height:578px;}
+.row{position:absolute;left:150px;width:780px;height:110px;background:#fff;border:6px solid #3b2418;border-radius:30px;box-shadow:0 8px 0 #3b2418;display:flex;align-items:center;font-weight:900;font-size:50px;color:#16325c;padding-left:120px;}
+.row .ck{position:absolute;left:24px;top:17px;width:64px;height:64px;border-radius:50%;background:#24801f;border:5px solid #3b2418;}
+.row .ck svg{position:absolute;inset:8px;}
+#s5-r1{top:200px;}#s5-r2{top:330px;}#s5-r3{top:460px;}
+.wave{position:absolute;left:330px;top:711px;width:420px;height:420px;border-radius:50%;border:10px solid #24801f;}
+
+  </style>
+  <div id="root" data-composition-id="sc5" data-width="1080" data-height="1920">
+    <div class="bg"></div>
+
+    <svg id="s5-warn" class="clip" data-start="0.15" data-duration="2.3" viewBox="0 0 400 360">
+      <path d="M200 20 L385 340 L15 340 Z" fill="#FFD24A" stroke="#3b2418" stroke-width="14" stroke-linejoin="round"/>
+      <rect x="182" y="110" width="36" height="140" rx="16" fill="#3b2418"/><circle cx="200" cy="295" r="22" fill="#3b2418"/></svg>
+    <div id="s5-w1" class="wave clip" data-start="4.6" data-duration="4.05"></div>
+    <div id="s5-w2" class="wave clip" data-start="5.2" data-duration="3.45"></div>
+    <div id="s5-tz" class="char">
+<svg id="s5t-svg" viewBox="0 -230 400 680" width="100%" height="100%" overflow="visible">
+  <defs>
+    <radialGradient id="s5t-hotg"><stop offset="0" stop-color="#ff2d2d" stop-opacity=".95"/><stop offset="1" stop-color="#ff2d2d" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse id="s5t-shadow" cx="200" cy="438" rx="125" ry="14" fill="rgba(0,0,0,.13)"/>
+  <g id="s5t-legs" stroke="#3b2418" stroke-width="8" stroke-linejoin="round">
+    <path d="M150 330 L148 405 Q148 420 165 420 L185 420 L188 330 Z" fill="#F7C9A4"/>
+    <path d="M250 330 L252 405 Q252 420 235 420 L215 420 L212 330 Z" fill="#F7C9A4"/>
+    <ellipse cx="160" cy="424" rx="34" ry="14" fill="#2f6fd6"/>
+    <ellipse cx="240" cy="424" rx="34" ry="14" fill="#2f6fd6"/>
+  </g>
+  <g id="s5t-armL"><path d="M88 215 Q55 245 42 290" stroke="#3b2418" stroke-width="22" fill="none" stroke-linecap="round"/>
+    <path d="M88 215 Q55 245 42 290" stroke="#F7C9A4" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <circle cx="40" cy="296" r="19" fill="#F7C9A4" stroke="#3b2418" stroke-width="7"/></g>
+  <g id="s5t-armR"><path d="M312 215 Q345 245 358 290" stroke="#3b2418" stroke-width="22" fill="none" stroke-linecap="round"/>
+    <path d="M312 215 Q345 245 358 290" stroke="#F7C9A4" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <circle cx="360" cy="296" r="19" fill="#F7C9A4" stroke="#3b2418" stroke-width="7"/></g>
+    <g id="s5t-musL" class="mus">
+      <path d="M202 70 L112 78 C92 0 78 -110 72 -225 L202 -225 Z" fill="#E8676B" stroke="#3b2418" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M100 -170 C112 -100 122 -30 140 60 M140 -200 C146 -120 152 -40 166 60" stroke="#B9424A" stroke-width="5" fill="none" stroke-linecap="round"/>
+    </g>
+    <g id="s5t-musR" class="mus">
+      <path d="M198 70 L288 78 C308 0 322 -110 328 -225 L198 -225 Z" fill="#E8676B" stroke="#3b2418" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M300 -170 C288 -100 278 -30 260 60 M260 -200 C254 -120 248 -40 234 60" stroke="#B9424A" stroke-width="5" fill="none" stroke-linecap="round"/>
+    </g>
+  <g id="s5t-body">
+    <path d="M200 40 C300 40 340 120 335 210 C330 300 290 348 200 348 C110 348 70 300 65 210 C60 120 100 40 200 40Z" fill="#F7C9A4" stroke="#3b2418" stroke-width="9"/>
+    <ellipse cx="200" cy="108" rx="66" ry="42" fill="#FFE6D0"/>
+    <path d="M150 96 Q200 70 250 96" stroke="#E9A982" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <circle id="s5t-hot" cx="200" cy="170" r="95" fill="url(#s5t-hotg)" opacity="0"/>
+    <g id="s5t-crack" fill="none" stroke="#8a2b1f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0">
+      <path d="M118 120 L140 150 L128 172 L152 196"/><path d="M286 110 L262 140 L278 160 L256 186"/><path d="M200 300 L190 322 L206 338"/>
+    </g>
+    <ellipse cx="122" cy="252" rx="22" ry="13" fill="#F59C9C" opacity=".75"/>
+    <ellipse cx="278" cy="252" rx="22" ry="13" fill="#F59C9C" opacity=".75"/>
+    <g id="s5t-eyes">
+      <ellipse cx="160" cy="205" rx="30" ry="36" fill="#fff" stroke="#3b2418" stroke-width="6"/>
+      <ellipse cx="240" cy="205" rx="30" ry="36" fill="#fff" stroke="#3b2418" stroke-width="6"/>
+      <g id="s5t-pupils"><circle cx="164" cy="212" r="14" fill="#3b2418"/><circle cx="244" cy="212" r="14" fill="#3b2418"/>
+        <circle cx="169" cy="206" r="5" fill="#fff"/><circle cx="249" cy="206" r="5" fill="#fff"/></g>
+    </g>
+    <g id="s5t-browN" stroke="#3b2418" stroke-width="7" fill="none" stroke-linecap="round"><path d="M135 158 Q160 146 185 156"/><path d="M215 156 Q240 146 265 158"/></g>
+    <g id="s5t-browW" stroke="#3b2418" stroke-width="7" fill="none" stroke-linecap="round" opacity="0"><path d="M135 150 Q160 160 185 170"/><path d="M215 170 Q240 160 265 150"/></g>
+    <path id="s5t-mSmile" d="M168 262 Q200 292 232 262" stroke="#3b2418" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path id="s5t-mGrin" d="M160 256 Q200 316 240 256 Z" fill="#7a2e2e" stroke="#3b2418" stroke-width="7" stroke-linejoin="round" opacity="0"/>
+    <path id="s5t-mPain" d="M162 284 Q200 250 238 284 L230 292 Q200 270 170 292 Z" fill="#7a2e2e" stroke="#3b2418" stroke-width="7" stroke-linejoin="round" opacity="0"/>
+    <ellipse id="s5t-mO" cx="200" cy="274" rx="17" ry="21" fill="#7a2e2e" stroke="#3b2418" stroke-width="6" opacity="0"/>
+    <path id="s5t-sweat" d="M318 150 Q332 175 318 186 Q304 175 318 150Z" fill="#7EC8F0" stroke="#3b2418" stroke-width="4" opacity="0"/>
+  </g>
+</svg></div>
+    <div id="s5-r1" class="row clip" data-start="2.6" data-duration="6.05"><div class="ck"><svg viewBox="0 0 40 40"><path d="M8 21 L17 30 L33 11" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>Мутахассис кўриги</div>
+    <div id="s5-r2" class="row clip" data-start="4.5" data-duration="4.15"><div class="ck"><svg viewBox="0 0 40 40"><path d="M8 21 L17 30 L33 11" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>Физиотерапия</div>
+    <div id="s5-r3" class="row clip" data-start="6.1" data-duration="2.55"><div class="ck"><svg viewBox="0 0 40 40"><path d="M8 21 L17 30 L33 11" stroke="#fff" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></div>Махсус машқлар</div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#s5-warn",{scale:.3,rotation:-10},{scale:1,rotation:0,duration:.4,ease:"back.out(3)"},0.15);
+    tl.to("#s5-warn",{rotation:4,duration:.12,yoyo:true,repeat:7,ease:"sine.inOut"},0.7);
+    tl.to("#s5-warn",{scale:.2,opacity:0,duration:.25,ease:"power2.in"},2.2);
+    tl.set("#s5t-musL,#s5t-musR",{scaleX:.5},0);
+    tl.set("#s5t-browN",{opacity:0},0);tl.set("#s5t-browW",{opacity:1},0);
+    tl.set("#s5t-mSmile",{opacity:0},0);tl.set("#s5t-mO",{opacity:1},0);
+    tl.fromTo("#s5-r1",{x:-900},{x:0,duration:.45,ease:"power3.out"},2.6);
+    tl.fromTo("#s5-r2",{x:-900},{x:0,duration:.45,ease:"power3.out"},4.5);
+    tl.fromTo("#s5-r3",{x:-900},{x:0,duration:.45,ease:"power3.out"},6.1);
+    tl.fromTo(".wave",{scale:.6,opacity:.9},{scale:1.5,opacity:0,duration:1.2,repeat:2,ease:"power1.out"},4.6);
+    tl.set("#s5t-mO",{opacity:0},4.7);tl.set("#s5t-mSmile",{opacity:1},4.7);
+    tl.set("#s5t-browW",{opacity:0},4.7);tl.set("#s5t-browN",{opacity:1},4.7);
+    tl.to("#s5t-musL",{scaleX:1.1,svgOrigin:"200 70",duration:1.4,ease:"back.out(2)"},6.2);
+    tl.to("#s5t-musR",{scaleX:1.1,svgOrigin:"200 70",duration:1.4,ease:"back.out(2)"},6.35);
+    tl.set("#s5t-mSmile",{opacity:0},6.6);tl.set("#s5t-mGrin",{opacity:1},6.6);
+    tl.fromTo("#s5-tz",{y:0},{y:-60,duration:.3,yoyo:true,repeat:3,ease:"power2.out"},6.6);
+    tl.fromTo("#s5t-armL",{rotation:0},{rotation:120,svgOrigin:"88 215",duration:.4,ease:"back.out(2)"},6.7);
+    tl.fromTo("#s5t-armR",{rotation:0},{rotation:-120,svgOrigin:"312 215",duration:.4,ease:"back.out(2)"},6.8);
+    tl.to("#s5t-eyes",{scaleY:.1,transformOrigin:"50% 55%",duration:.06,yoyo:true,repeat:1},1.4);tl.to("#s5t-eyes",{scaleY:.1,transformOrigin:"50% 55%",duration:.06,yoyo:true,repeat:1},5.5);
+
+    window.__timelines["sc5"] = tl;
+  </script>
+</template>

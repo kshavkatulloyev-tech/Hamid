@@ -1,0 +1,89 @@
+<template>
+  <style>
+
+#root{position:absolute;inset:0;overflow:hidden;font-family:"Montserrat",sans-serif;}
+.bg{position:absolute;inset:0;background:linear-gradient(180deg,#DFF1FF 0%,#FFF6E5 62%,#FFE9C7 100%);}
+.tag{position:absolute;left:0;right:0;text-align:center;font-weight:900;color:#16325c;}
+.pill{display:inline-block;padding:18px 40px;border-radius:999px;font-weight:900;font-size:62px;border:6px solid #3b2418;box-shadow:0 10px 0 #3b2418;}
+.char{position:absolute;}
+.burst{position:absolute;z-index:5;font-weight:900;color:#fff;-webkit-text-stroke:3px #3b2418;}
+
+
+#s6-tz{left:370px;top:330px;width:340px;height:578px;}
+.card{position:absolute;top:780px;width:430px;height:300px;border:7px solid #3b2418;border-radius:40px;box-shadow:0 12px 0 #3b2418;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#fff;font-weight:900;font-size:60px;}
+#s6-up{left:70px;background:#2f6fd6;}#s6-dn{left:580px;background:#24801f;}
+#s6-com{position:absolute;left:190px;top:200px;width:700px;height:150px;background:#fff;border:7px solid #3b2418;border-radius:40px;box-shadow:0 10px 0 #3b2418;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:66px;color:#16325c;}
+#s6-com:after{content:"";position:absolute;left:120px;bottom:-46px;border:22px solid transparent;border-top:28px solid #3b2418;}
+
+  </style>
+  <div id="root" data-composition-id="sc6" data-width="1080" data-height="1920">
+    <div class="bg"></div>
+
+    <div id="s6-tz" class="char">
+<svg id="s6t-svg" viewBox="0 -230 400 680" width="100%" height="100%" overflow="visible">
+  <defs>
+    <radialGradient id="s6t-hotg"><stop offset="0" stop-color="#ff2d2d" stop-opacity=".95"/><stop offset="1" stop-color="#ff2d2d" stop-opacity="0"/></radialGradient>
+  </defs>
+  <ellipse id="s6t-shadow" cx="200" cy="438" rx="125" ry="14" fill="rgba(0,0,0,.13)"/>
+  <g id="s6t-legs" stroke="#3b2418" stroke-width="8" stroke-linejoin="round">
+    <path d="M150 330 L148 405 Q148 420 165 420 L185 420 L188 330 Z" fill="#F7C9A4"/>
+    <path d="M250 330 L252 405 Q252 420 235 420 L215 420 L212 330 Z" fill="#F7C9A4"/>
+    <ellipse cx="160" cy="424" rx="34" ry="14" fill="#2f6fd6"/>
+    <ellipse cx="240" cy="424" rx="34" ry="14" fill="#2f6fd6"/>
+  </g>
+  <g id="s6t-armL"><path d="M88 215 Q55 245 42 290" stroke="#3b2418" stroke-width="22" fill="none" stroke-linecap="round"/>
+    <path d="M88 215 Q55 245 42 290" stroke="#F7C9A4" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <circle cx="40" cy="296" r="19" fill="#F7C9A4" stroke="#3b2418" stroke-width="7"/></g>
+  <g id="s6t-armR"><path d="M312 215 Q345 245 358 290" stroke="#3b2418" stroke-width="22" fill="none" stroke-linecap="round"/>
+    <path d="M312 215 Q345 245 358 290" stroke="#F7C9A4" stroke-width="10" fill="none" stroke-linecap="round"/>
+    <circle cx="360" cy="296" r="19" fill="#F7C9A4" stroke="#3b2418" stroke-width="7"/></g>
+  <g id="s6t-body">
+    <path d="M200 40 C300 40 340 120 335 210 C330 300 290 348 200 348 C110 348 70 300 65 210 C60 120 100 40 200 40Z" fill="#F7C9A4" stroke="#3b2418" stroke-width="9"/>
+    <ellipse cx="200" cy="108" rx="66" ry="42" fill="#FFE6D0"/>
+    <path d="M150 96 Q200 70 250 96" stroke="#E9A982" stroke-width="6" fill="none" stroke-linecap="round"/>
+    <circle id="s6t-hot" cx="200" cy="170" r="95" fill="url(#s6t-hotg)" opacity="0"/>
+    <g id="s6t-crack" fill="none" stroke="#8a2b1f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0">
+      <path d="M118 120 L140 150 L128 172 L152 196"/><path d="M286 110 L262 140 L278 160 L256 186"/><path d="M200 300 L190 322 L206 338"/>
+    </g>
+    <ellipse cx="122" cy="252" rx="22" ry="13" fill="#F59C9C" opacity=".75"/>
+    <ellipse cx="278" cy="252" rx="22" ry="13" fill="#F59C9C" opacity=".75"/>
+    <g id="s6t-eyes">
+      <ellipse cx="160" cy="205" rx="30" ry="36" fill="#fff" stroke="#3b2418" stroke-width="6"/>
+      <ellipse cx="240" cy="205" rx="30" ry="36" fill="#fff" stroke="#3b2418" stroke-width="6"/>
+      <g id="s6t-pupils"><circle cx="164" cy="212" r="14" fill="#3b2418"/><circle cx="244" cy="212" r="14" fill="#3b2418"/>
+        <circle cx="169" cy="206" r="5" fill="#fff"/><circle cx="249" cy="206" r="5" fill="#fff"/></g>
+    </g>
+    <g id="s6t-browN" stroke="#3b2418" stroke-width="7" fill="none" stroke-linecap="round"><path d="M135 158 Q160 146 185 156"/><path d="M215 156 Q240 146 265 158"/></g>
+    <g id="s6t-browW" stroke="#3b2418" stroke-width="7" fill="none" stroke-linecap="round" opacity="0"><path d="M135 150 Q160 160 185 170"/><path d="M215 170 Q240 160 265 150"/></g>
+    <path id="s6t-mSmile" d="M168 262 Q200 292 232 262" stroke="#3b2418" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <path id="s6t-mGrin" d="M160 256 Q200 316 240 256 Z" fill="#7a2e2e" stroke="#3b2418" stroke-width="7" stroke-linejoin="round" opacity="0"/>
+    <path id="s6t-mPain" d="M162 284 Q200 250 238 284 L230 292 Q200 270 170 292 Z" fill="#7a2e2e" stroke="#3b2418" stroke-width="7" stroke-linejoin="round" opacity="0"/>
+    <ellipse id="s6t-mO" cx="200" cy="274" rx="17" ry="21" fill="#7a2e2e" stroke="#3b2418" stroke-width="6" opacity="0"/>
+    <path id="s6t-sweat" d="M318 150 Q332 175 318 186 Q304 175 318 150Z" fill="#7EC8F0" stroke="#3b2418" stroke-width="4" opacity="0"/>
+  </g>
+</svg></div>
+    <div id="s6-up" class="card clip" data-start="1.4" data-duration="6.35"><svg viewBox="0 0 100 100" width="120" height="120"><path d="M50 10 L88 52 L64 52 L64 90 L36 90 L36 52 L12 52 Z" fill="#fff" stroke="#3b2418" stroke-width="6" stroke-linejoin="round"/></svg><span>Чиқишда</span></div>
+    <div id="s6-dn" class="card clip" data-start="1.6" data-duration="6.15"><svg viewBox="0 0 100 100" width="120" height="120"><path d="M50 90 L88 48 L64 48 L64 10 L36 10 L36 48 L12 48 Z" fill="#fff" stroke="#3b2418" stroke-width="6" stroke-linejoin="round"/></svg><span>Тушишда</span></div>
+    <div id="s6-com" class="clip" data-start="6.1" data-duration="1.65">Изоҳга ёзинг!</div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo("#s6-tz",{y:40,scale:.9},{y:0,scale:1,duration:.4,ease:"back.out(2)"},0);
+    tl.fromTo("#s6t-armR",{rotation:0},{rotation:-100,svgOrigin:"312 215",duration:.4,ease:"back.out(2)"},0.3);
+    tl.fromTo("#s6-up",{y:500},{y:0,duration:.45,ease:"back.out(1.6)"},1.4);
+    tl.fromTo("#s6-dn",{y:500},{y:0,duration:.45,ease:"back.out(1.6)"},1.6);
+    tl.fromTo("#s6-up",{scale:1},{scale:1.1,duration:.25,yoyo:true,repeat:1,ease:"power2.out"},3.7);
+    tl.fromTo("#s6t-pupils",{x:0,y:0},{x:-12,y:14,duration:.25},3.7);
+    tl.fromTo("#s6-dn",{scale:1},{scale:1.1,duration:.25,yoyo:true,repeat:1,ease:"power2.out"},4.6);
+    tl.to("#s6t-pupils",{x:12,y:14,duration:.25},4.6);
+    tl.to("#s6t-armR",{rotation:0,duration:.3},5.8);
+    tl.set("#s6t-mSmile",{opacity:0},5.9);tl.set("#s6t-mGrin",{opacity:1},5.9);
+    tl.to("#s6t-pupils",{x:0,y:0,duration:.25},5.9);
+    tl.fromTo("#s6-com",{scale:.3},{scale:1,duration:.35,ease:"back.out(3)"},6.1);
+    tl.to("#s6t-eyes",{scaleY:.1,transformOrigin:"50% 55%",duration:.06,yoyo:true,repeat:1},2.4);tl.to("#s6t-eyes",{scaleY:.1,transformOrigin:"50% 55%",duration:.06,yoyo:true,repeat:1},5.2);
+
+    window.__timelines["sc6"] = tl;
+  </script>
+</template>
